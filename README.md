@@ -72,6 +72,7 @@ Business-ready dimensional model, built entirely with a single **T-SQL stored pr
 
 ## Tech Stack
 
+```
 | Category | Tools |
 |---|---|
 | Platform | Microsoft Fabric |
