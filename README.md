@@ -80,7 +80,7 @@ Business-ready dimensional model, built entirely with a single **T-SQL stored pr
 | Storage | Fabric Lakehouse (Delta), Fabric Warehouse |
 | Orchestration | Fabric Data Pipelines |
 | Semantic Layer | Power BI Direct Lake |
-| Visualization | Power BI Desktop / Service |
+| Visualization | Power BI |
 | Source Systems | SQL Server, AWS S3 |
 
 ```
