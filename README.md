@@ -1,4 +1,4 @@
-# E-Commerce-Data-Platform-Using-Microsoft-Fabric
+# E-Commerce Data Platform Using Microsoft Fabric
 
 > An end-to-end data engineering & analytics project built on **Microsoft Fabric**
 <img src="Images/Project Architecture.png"/>
