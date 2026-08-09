@@ -26,6 +26,7 @@ E-Commerce-Data-Platform-Using-Microsoft-Fabric/
 ├── Scripts/
 │   ├── sp_build_gold_ecommerce.sql
 └── README.md
+```
 
 **Data sources:**
 - On-prem SQL Server (via On-premises Data Gateway): `customers`, `orders`, `order_items`, `order_payments`, `sellers`, `products` - these tables created from csv files in Dataset folder through SSMS import wizard
